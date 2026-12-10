@@ -1,0 +1,44 @@
+v1.0.0 host regression, 2026-12-09
+Command: sh Tests/run_host_checks.sh
+Exit status: 0
+The following is actual host output; pin encoding tests are software tests, not physical measurements.
+
+Early degraded CO + overrange PM: A 41.50, B 3.72, N 0.00, GPIO 3
+Reproduced smoke+reactive without gas rise: N only, LOW CO2 RISE, GPIO unresolved.
+PASS: 9 ppm commissioning, early provisional ratio, below-50 A advisory, saturated PM+VOC detection, invalid withdrawal, recovery.
+PASS: all eight physical pin encodings and no-data output
+PASS: all 32 device availability combinations, normalized scores, argmax and GPIO BSRR
+PM+gas no ratio: N 4.0 A 19.2 B 19.2 C 19.2 D 19.2 K 19.2 GPIO 3 (tie)
+PASS: ratio-based A and B/K tie, no ratio required for GPIO
+PASS: all six output codes accepted (interface test, not class discrimination)
+PASS: fine particle support; withdrawal when unavailable
+PASS: low-PM B/K support withdrawn on PM loss
+PASS: consecutive score smoothing and gap reset
+Integrated no-ratio smoke: N 4.0, A 19.2, GPIO 3
+PASS: integrated pipeline smoke without ratio, degraded CO, recovery
+Low-PM carbon+heat: N 12.0 A 18.2 B 27.6 K 26.5 GPIO 4
+PASS: low-PM confirmation and isolated VOC rejection (detector state)
+PASS: trace ring wrap, raw and decision capture; bytes=6220
+Integrated no-ratio smoke: N 4.0, A 19.2, GPIO 3
+PASS: integrated pipeline smoke without ratio, degraded CO, recovery
+Low-PM carbon+heat: N 12.0 A 12.6 B 25.1 K 25.1 GPIO 4
+PASS: low-PM confirmation and isolated VOC rejection (detector state)
+PASS: trace ring wrap, raw and decision capture; bytes=6220
+A-like synthetic: N 4.00 A 54.42 B 10.61 C 6.65 D 6.65 K 17.67 GPIO 3
+B-like synthetic: N 12.00 A 16.71 B 30.21 C 5.83 D 5.83 K 29.42 GPIO 4
+Low-carbon thermal aerosol (ambiguous): N 4.00 A 21.87 B 22.51 C 9.24 D 19.64 K 22.74 GPIO 7
+Saturated PM, numerical profile withdrawn: N 4.00 A 19.20 B 19.20 C 19.20 D 19.20 K 19.20 GPIO 3
+Oil/aerosol-like overlapping profile: N 4.00 A 24.90 B 25.39 C 10.16 D 10.16 K 25.39 GPIO 4
+Missing PM reference, profile withdrawn: N 4.00 A 19.20 B 19.20 C 19.20 D 19.20 K 19.20 GPIO 3
+PASS: bounded provisional profiles, normalized argmax, missing reference and saturation fallback
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+PASS: raw capture round trip, degraded CO, saturated PM, missing CO2, CRC rejection

@@ -1,0 +1,22 @@
+# Generated CubeIDE build output
+/Debug/
+/Release/
+/build/
+/.metadata/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+# Local debugger and operating-system settings
+*.launch
+*.log
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+#ifndef FEATURE_CONFIG_H
+#define FEATURE_CONFIG_H
+
+/* Research-only gates. None of these are validated fire thresholds. */
+#define FEATURE_MIN_TREND_SAMPLES 3U
+#define FEATURE_MIN_COVERAGE_PCT 70U
+#define FEATURE_MIN_PM_TOTAL 1.0f
+#define FEATURE_MIN_NC_TOTAL 1.0f
+#define FEATURE_MIN_CO2_DELTA_PPM 30.0f
+#define FEATURE_GAS_MIN_OBSERVATION_MS 120000U
+#define FEATURE_GAS_MAX_SKEW_MS 6000U
+#define FEATURE_TEMP_MAX_SKEW_MS 6000U
+#define FEATURE_EVENT_ABOVE_SIGMA 3.0f
+
+#endif

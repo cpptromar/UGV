@@ -1,0 +1,23 @@
+Records: 131; unique source URLs: 57
+Primary classes: {'A': 98, 'B': 13, 'D': 11, 'K': 9}
+Contextual C records: 30
+
+CO/CO2 molar equivalent
+A | Design Fires - Residential and Office Items | n=2 | min=0.014011762 median=0.019650822 max=0.025289881
+A | Global Burning Properties of Little Bluestem, Excelsior, and Douglas Fir | n=9 | min=0.015083531 median=0.030915817 max=0.099223844
+A | Multiple Item Transient Combustion Calorimetry | n=4 | min=0.020079096 median=0.022732467 max=0.025256601
+A | Vertical Upward Flame Spread on Parallel Panels | n=9 | min=0.0037920609 median=0.071509794 max=0.35132447
+B | Pool / burner fire experiments | n=9 | min=0.00018832127 median=0.0016617449 max=0.0044306861
+Total by class: {'A': 24, 'B': 9}
+
+soot/CO2 mass yield
+A | Design Fires - Residential and Office Items | n=2 | min=0.017127287 median=0.018837616 max=0.020547945
+A | Global Burning Properties of Little Bluestem, Excelsior, and Douglas Fir | n=8 | min=0.00058221024 median=0.00085297854 max=0.0029898143
+A | Multiple Item Transient Combustion Calorimetry | n=4 | min=0.00093655589 median=0.0012605206 max=0.001463564
+A | Vertical Upward Flame Spread on Parallel Panels | n=7 | min=0.002039801 median=0.006749226 max=0.25465839
+B | Pool / burner fire experiments | n=8 | min=0.00016532258 median=0.0050546939 max=0.029644269
+K | Stovetop Cooking Pan Fire Safety | n=1 | min=0.036046512 median=0.036046512 max=0.036046512
+Total by class: {'A': 21, 'B': 8, 'K': 1}
+
+Do not treat soot yield as SPS30 ambient PM mass or published VOC mass as SGP41 index.
+No matched six-state Phoenix recordings, no independent classification accuracy estimate.

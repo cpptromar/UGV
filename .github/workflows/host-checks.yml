@@ -1,0 +1,14 @@
+name: Firmware host checks
+on: [push, pull_request]
+jobs:
+  host-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run host regression checks
+        run: |
+          if [ -f Tests/run_host_checks.sh ]; then
+            sh Tests/run_host_checks.sh
+          else
+            sh Phoenix_UGV/Tests/run_host_checks.sh
+          fi
