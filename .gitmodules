@@ -1,0 +1,3 @@
+[submodule "enhanced_rmpd_ros"]
+	path = enhanced_rmpd_ros
+	url = https://github.com/JD-C-hub/enhanced_rmpd_ros.git
